@@ -30,8 +30,13 @@ jobs:
 
       - name: Prepare site
         run: |
-          mkdir -p _site
-          cp cafe-demo.html _site/index.html
+          mkdir -p _site/assets/latte
+          cp index.html style.css art.js game.js _site/
+          cp assets/cafe-interior.png _site/assets/
+          cp assets/latte/ceramic-cup-illustration.jpg \
+            assets/latte/coffee-bean-sack.jpg \
+            assets/latte/milk-pitcher-illustration.jpg \
+            _site/assets/latte/
 
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v3

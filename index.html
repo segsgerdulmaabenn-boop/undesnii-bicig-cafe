@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="mn">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#F5EBD9">
+  <title>Өхөөрдөм кафе</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <div id="app">
+    <div id="stage">
+      <section id="title" class="screen active" aria-label="Үндсэн цэс"></section>
+
+      <section id="game" class="screen" aria-label="Кафе">
+        <div id="scenebg"></div>
+        <div id="decor"></div>
+        <div id="tables"></div>
+        <header class="hud">
+          <div class="pill level"><span class="i" data-i="cup"></span><b id="hudLevel">Түвшин 1</b></div>
+          <div class="xp">
+            <small>ТУРШЛАГА</small>
+            <div class="bar"><i id="xpFill"></i><em id="xpText">0 / 80</em></div>
+          </div>
+          <div class="grow"></div>
+          <button class="pill jar" data-act="deposit" title="Цуглуулсан зоосоо хадгалах">
+            <span class="i" data-i="jar"></span><b id="hudJar">0 / 12</b><small>Хадгалах</small>
+          </button>
+          <div class="pill coin"><span class="i" data-i="coin"></span><b id="hudPaws">0</b></div>
+          <button class="ibtn" data-act="goShop" title="Дэлгүүр"><span class="i" data-i="store"></span></button>
+          <button class="ibtn" data-act="help" title="Тоглох заавар"><span class="i" data-i="book"></span></button>
+          <button class="ibtn" data-act="settings" title="Тохиргоо"><span class="i" data-i="gear"></span></button>
+        </header>
+        <main id="panel"></main>
+        <nav class="tabs" id="tabs" aria-label="Кафены цэс"></nav>
+      </section>
+
+      <div id="modal" class="modal" role="dialog" aria-modal="true"></div>
+      <div id="toasts" aria-live="polite"></div>
+    </div>
+  </div>
+  <script src="./art.js" defer></script>
+  <script src="./game.js" defer></script>
+</body>
+</html>
